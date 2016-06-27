@@ -1,1 +1,1 @@
-![Witcher 3 Theme](http://i.imgur.com/IHKBL2o.png)to use this theme you need [__BetterDiscord__](https://betterdiscord.net/)
+<a href="http://imgur.com/XfXvF6v"><img src="http://i.imgur.com/XfXvF6v.gif" title="source: imgur.com" /></a> to use this theme you need [__BetterDiscord__](https://betterdiscord.net/)
