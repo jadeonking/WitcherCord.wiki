@@ -1,1 +1,1 @@
-<a href="http://imgur.com/XfXvF6v"><img src="http://i.imgur.com/XfXvF6v.gif" title="source: imgur.com" /></a> to use this theme you need [__BetterDiscord__](https://betterdiscord.net/)
+[![Screenshot](http://bit.ly/28ZstSe)](https://gfycat.com/ImpossibleFewGoat) to use this theme you need [__BetterDiscord__](https://betterdiscord.net/)
