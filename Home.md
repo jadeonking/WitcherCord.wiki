@@ -1,1 +1,1 @@
-[![Screenshot](http://bit.ly/28ZstSe)](https://gfycat.com/ImpossibleFewGoat) to use this theme you need [__BetterDiscord__](https://betterdiscord.net/)
+To use this theme you need [__BetterDiscord__](https://betterdiscord.net/)
